@@ -1,5 +1,6 @@
-# Q&A
+Welcome to the Crazy Envoy Wiki page.
 
-Q: Where can I find the permission to this?
+Wiki Pages:
 
-  A: You can find the permissions all on the main page. https://www.spigotmc.org/resources/32870/
+* [Placeholders](https://github.com/kicjow/Crazy-Envoy/wiki/Placeholders)
+* [Commands and Permissions](https://github.com/kicjow/Crazy-Envoy/wiki/Commands-and-Permissions)
