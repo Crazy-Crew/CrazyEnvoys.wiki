@@ -14,4 +14,6 @@ Command|Permission|Description
 `/Envoy Stop`|`envoy.stop`|Stops the current envoy event.
 `/Envoy Center`|`envoy.center`|Sets the center for the random crate drops.
 
-*Use the permission `envoy.bypass` to use all commands.
+* Use the permission `envoy.bypass` to use all commands.
+
+* To use flares you need the permission `envoy.flare.use`.
