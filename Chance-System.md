@@ -1,6 +1,6 @@
 This is how the chance system works in Crazy Envoy when finding the prize of a crate.
 
-**Don't use actual Decimals in the Chance option as that is what the Max Range is meant for.**
+**Don't use Decimals in the chance options as it will not work.**
 
 ### Checking all prizes:
 1. Gets the next prize on the list.
