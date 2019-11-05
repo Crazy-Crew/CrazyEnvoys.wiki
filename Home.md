@@ -1,6 +1,3 @@
 Welcome to the Crazy Envoy Wiki page.
 
-Wiki Pages:
-
-* [Placeholders](https://github.com/kicjow/Crazy-Envoy/wiki/Placeholders)
-* [Commands and Permissions](https://github.com/kicjow/Crazy-Envoy/wiki/Commands-and-Permissions)
+Use the sidebar to the right for quick access to the wiki pages.
