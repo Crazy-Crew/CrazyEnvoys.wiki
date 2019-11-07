@@ -8,7 +8,7 @@ Command|Permission|Description
 `/envoy time`|`envoy.time`|Shows the time till the envoy starts or ends.
 `/envoy drops [page]`|`envoy.drops`|Shows all the current crate locations.
 `/envoy ignore`|`envoy.ignore`|Mutes the envoy collecting message for the user.
-`/envoy flare [amount] [player]`|`envoy.flare`|Gives a player a flare to start the envoy.
+`/envoy flare [amount] [player]`|`envoy.flare.give`|Gives a player a flare to start the envoy.
 `/envoy edit`|`envoy.edit`|Sets the player into editor mode which allows them to edit the drop locations.
 `/envoy start`|`envoy.start`|Starts the envoy event.
 `/envoy stop`|`envoy.stop`|Stops the current envoy event.
