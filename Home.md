@@ -14,7 +14,7 @@ Have an issue or bug? Please go to the [issues tab](https://github.com/badbones6
 ### Other Resources by BadBones69
 
  - [Vouchers](https://www.spigotmc.org/resources/vouchers.13654/) **(Premium)**
- - [EpicSellChest](https://www.spigotmc.org/resources/epic-sell-chest.48597/) **(Premium)**
+ - [EpicSellChest](https://www.spigotmc.org/resources/epic-sell-chest.48597/)
  - [CrazyCrates](https://www.spigotmc.org/resources/crazy-crates.17599/)
  - [CrazyAuctions](https://www.spigotmc.org/resources/crazy-auctions.25219/)
  - [CrazyEnchantments](https://www.spigotmc.org/resources/crazy-enchantments.16470/)
