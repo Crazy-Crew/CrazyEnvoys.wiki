@@ -5,6 +5,7 @@ Use the sidebar to the right to find the topic you're looking for!
 We have a great community discord that has staff willing to help you and figure out your issues! [Join today!](https://discord.gg/crazycrew)
 
 (Please remember we are not **always** at our computers but we try to help when possible!)
+
 ## SpigotMC
 Our SpigotMC page is located @ [SpigotMC](https://www.spigotmc.org/resources/crazy-envoy.32870/)
 
