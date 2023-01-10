@@ -1,4 +1,4 @@
-# PlaceHolders:
+# Placeholders:
 
 [Placeholder]((https://www.spigotmc.org/resources/6245/))|Description
 ---|---
