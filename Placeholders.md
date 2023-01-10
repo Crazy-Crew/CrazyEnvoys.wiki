@@ -1,6 +1,5 @@
-# Placeholders:
-
-[Placeholder]((https://www.spigotmc.org/resources/6245/))|Description
+### [PlaceholderAPI](https://www.spigotmc.org/resources/6245/
+[Placeholder](https://www.spigotmc.org/resources/6245/)|Description
 ---|---
 `%crazyenvoys_cooldown%`|`Shows the cooldown until the next envoy.`
 `%crazyenvoys_time_left%`|`Shows how much time is left on the current envoy.`
