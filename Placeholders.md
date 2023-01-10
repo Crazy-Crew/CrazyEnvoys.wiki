@@ -1,4 +1,4 @@
-### [PlaceholderAPI](https://www.spigotmc.org/resources/6245/
+### [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
 [Placeholder](https://www.spigotmc.org/resources/6245/)|Description
 ---|---
 `%crazyenvoys_cooldown%`|`Shows the cooldown until the next envoy.`
