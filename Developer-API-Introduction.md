@@ -30,7 +30,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly "com.badbones69.crazyenvoys:crazyenvoys:1.4.19"
+    compileOnly "com.badbones69.crazyenvoys:crazyenvoys-api:1.4.20.1"
 }
 ```
 </details>
@@ -49,7 +49,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly("com.badbones69.crazyenvoys", "crazyenvoys", "1.4.19")
+    compileOnly("com.badbones69.crazyenvoys", "crazyenvoys-api", "1.4.20.1")
 }
 ```
 </details>
@@ -62,7 +62,7 @@ dependencies {
 
 ```xml
 <repository>
-  <id>crazycrew-repo-releases</id>
+  <id>crazycrew-releases</id>
   <url>https://repo.crazycrew.us/releases</url>
 </repository>
 ```
@@ -70,8 +70,8 @@ dependencies {
 ```xml
 <dependency>
   <groupId>com.badbones69.crazyenvoys</groupId>
-  <artifactId>crazyenvoys</artifactId>
-  <version>1.4.19</version>
+  <artifactId>crazyenvoys-api</artifactId>
+  <version>1.4.20.1</version>
  </dependency>
 ```
 </details>
