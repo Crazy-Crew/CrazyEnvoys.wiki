@@ -2,10 +2,9 @@
 
 Command|Permission|Description
 ---|---|---
-`/envoy`|`envoy.time`|Shows all the current crate locations.
+`/envoy` `/envoy time`|`envoy.time`|Shows the time till the envoy starts or ends.
 `/envoy help`|`envoy.help`|Shows all crazy envoy commands.
 `/envoy reload`|`envoy.reload`|Reloads all the files and tiers.
-`/envoy time`|`envoy.time`|Shows the time till the envoy starts or ends.
 `/envoy drops [page]`|`envoy.drops`|Shows all the current crate locations.
 `/envoy ignore`|`envoy.ignore`|Mutes the envoy collecting message for the user.
 `/envoy flare [amount] [player]`|`envoy.flare.give`|Gives a player a flare to start the envoy.
@@ -17,3 +16,5 @@ Command|Permission|Description
 * Use the permission `envoy.bypass` to use all commands.
 
 * To use flares you need the permission `envoy.flare.use`.
+
+* To see envoy locations at the start, you need the permission `envoy.locations`.
